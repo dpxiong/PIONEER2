@@ -1,0 +1,3 @@
+uniprot1	uniprot2
+L0R8F8	Q96EH3
+O00522	O00522
